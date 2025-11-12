@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro Equipo - DropBarber Elite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo" onclick="location.href='index.html'">DropBarber</div>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="about.html">Acerca de</a>
+                <a href="services.html">Servicios</a>
+                <a href="gallery.html">Galería</a>
+                <a href="barbers.html" class="active">Barberos</a>
+                <a href="tips.html">Tips</a>
+                <a href="testimonials.html">Testimonios</a>
+                <a href="contact.html">Contacto</a>
+                <button class="header-cta" onclick="location.href='contact.html'">Reservar Cita</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+
+<!-- BARBERS -->
+<section aria-label="Nuestro Equipo">
+    <div class="container">
+        <h2>Nuestro Equipo</h2>
+        
+        <!-- Equipo de barberos -->
+        <div class="barbers-grid">
+            <!-- Jorge Emilio Sotelo V. -->
+            <div class="barber-profile" onclick="openDialog('jorge')">
+                <div class="barber-header">
+                    <img src="jorge.jpg" alt="Foto de Jorge" class="barber-photo">
+                    <div class="barber-info">
+                        <h3>Jorge Emilio Sotelo V.</h3>
+                        <p class="barber-title">Especialista</p>
+                        <p class="barber-specialty">Técnico en Programación</p>
+                    </div>
+                </div>
+                <div class="barber-details">
+                    <ul>
+                        <li>
+                            <strong>Edad:</strong>
+                            <span>17 años</span>
+                        </li>
+                        <li>
+                            <strong>Estatura:</strong>
+                            <span>167 cm</span>
+                        </li>
+                        <li>
+                            <strong>Institución:</strong>
+                            <span>CBTIS Nº82</span>
+                        </li>
+                        <li>
+                            <strong>Teléfono:</strong>
+                            <span>777 438 13 87</span>
+                        </li>
+                        <li>
+                            <strong>Instagram:</strong>
+                            <span>
+                                <a href="https://www.instagram.com/zx._yorchh_/?next=%2F" target="_blank">
+                                    <svg viewBox="0 0 24 24" width="20" height="20">
+                                        <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 4a5 5 0 110 10 5 5 0 010-10zm6.5-.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" />
+                                    </svg>
+                                    zx._yorchh_
+                                </a>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Paulino Antonio C. G. -->
+            <div class="barber-profile" onclick="openDialog('paulino')">
+                <div class="barber-header">
+                    <img src="paulino.jpg" alt="Foto de Paulino" class="barber-photo">
+                    <div class="barber-info">
+                        <h3>Paulino Antonio C. G.</h3>
+                        <p class="barber-title">Especialista</p>
+                        <p class="barber-specialty">Técnico en Programación</p>
+                    </div>
+                </div>
+                <div class="barber-details">
+                    <ul>
+                        <li>
+                            <strong>Edad:</strong>
+                            <span>17 años</span>
+                        </li>
+                        <li>
+                            <strong>Estatura:</strong>
+                            <span>180 cm</span>
+                        </li>
+                        <li>
+                            <strong>Institución:</strong>
+                            <span>CBTIS Nº82</span>
+                        </li>
+                        <li>
+                            <strong>Teléfono:</strong>
+                            <span>762 114 02 75</span>
+                        </li>
+                        <li>
+                            <strong>Instagram:</strong>
+                            <span>
+                                <a href="https://www.instagram.com/_antondm/?next=%2F" target="_blank">
+                                    <svg viewBox="0 0 24 24" width="20" height="20">
+                                        <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 4a5 5 0 110 10 5 5 0 010-10zm6.5-.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" />
+                                    </svg>
+                                    _antondm
+                                </a>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Ángel Yahel G. Salas -->
+            <div class="barber-profile" onclick="openDialog('angel')">
+                <div class="barber-header">
+                    <img src="angel.jpg" alt="Foto de Ángel" class="barber-photo">
+                    <div class="barber-info">
+                        <h3>Ángel Yahel G. Salas</h3>
+                        <p class="barber-title">Especialista</p>
+                        <p class="barber-specialty">Técnico en Programación</p>
+                    </div>
+                </div>
+                <div class="barber-details">
+                    <ul>
+                        <li>
+                            <strong>Edad:</strong>
+                            <span>18 años</span>
+                        </li>
+                        <li>
+                            <strong>Estatura:</strong>
+                            <span>176 cm</span>
+                        </li>
+                        <li>
+                            <strong>Institución:</strong>
+                            <span>CBTIS Nº82</span>
+                        </li>
+                        <li>
+                            <strong>Teléfono:</strong>
+                            <span>762 122 2889</span>
+                        </li>
+                        <li>
+                            <strong>Instagram:</strong>
+                            <span>
+                                <a href="https://www.instagram.com/gs_angss/?next=%2F" target="_blank">
+                                    <svg viewBox="0 0 24 24" width="20" height="20">
+                                        <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 4a5 5 0 110 10 5 5 0 010-10zm6.5-.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" />
+                                    </svg>
+                                    gs_angss
+                                </a>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>DropBarber Elite</h3>
+                <p>Estilo, precisión y cuidado en cada corte — vive la experiencia de una barbería profesional con técnicas tradicionales y acabados modernos.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Acerca de</a></li>
+                    <li><a href="services.html">Servicios</a></li>
+                    <li><a href="gallery.html">Galería</a></li>
+                    <li><a href="tips.html">Tips</a></li>
+                    <li><a href="testimonials.html">Testimonios</a></li>
+                    <li><a href="barbers.html">Barberos</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Guadalupe S/N, Ciudad de Culiacan</p>
+                <p><i class="fas fa-phone"></i> +52 55 7740 2845</p>
+                <p><i class="fas fa-envelope"></i> contacto@dropbarber.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 <strong>DropBarber Elite</strong> • Estilo y tradición.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- MODALES -->
+<div class="overlay" id="overlay" onclick="closeAllDialogs()"></div>
+
+<div class="dialog" id="jorge-dialog" aria-hidden="true" role="dialog" aria-labelledby="jorge-title">
+    <div class="head">
+        <div id="jorge-title"><strong>Jorge Emilio Sotelo V.</strong></div>
+        <div style="display:flex;gap:8px">
+            <button aria-label="Maximizar" onclick="toggleDialogSize('jorge')" style="background:transparent;border:none;cursor:pointer;font-weight:700">🗖</button>
+            <button aria-label="Cerrar" onclick="closeDialog('jorge')" style="background:transparent;border:none;cursor:pointer;font-weight:700">✖</button>
+        </div>
+    </div>
+    <div class="body">
+        <img src="jorge.jpg" alt="Foto de Jorge" class="photo">
+        <div class="info">
+            <ul>
+                <li><strong>Edad:</strong> 17 años</li>
+                <li><strong>Estatura:</strong> 167 cm</li>
+                <li><strong>Institución:</strong> CBTIS Nº82</li>
+                <li><strong>Especialidad:</strong> Técnico en Programación</li>
+                <li><strong>Teléfono:</strong> 777 438 13 87</li>
+                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/zx._yorchh_/?next=%2F" target="_blank">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 4a5 5 0 110 10 5 5 0 010-10zm6.5-.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="dialog" id="paulino-dialog" aria-hidden="true" role="dialog" aria-labelledby="paulino-title">
+    <div class="head">
+        <div id="paulino-title"><strong>Paulino Antonio C. G.</strong></div>
+        <div style="display:flex;gap:8px">
+            <button aria-label="Maximizar" onclick="toggleDialogSize('paulino')" style="background:transparent;border:none;cursor:pointer;font-weight:700">🗖</button>
+            <button aria-label="Cerrar" onclick="closeDialog('paulino')" style="background:transparent;border:none;cursor:pointer;font-weight:700">✖</button>
+        </div>
+    </div>
+    <div class="body">
+        <img src="paulino.jpg" alt="Foto de Paulino" class="photo">
+        <div class="info">
+            <ul>
+                <li><strong>Edad:</strong> 17 años</li>
+                <li><strong>Estatura:</strong> 180 cm</li>
+                <li><strong>Institución:</strong> CBTIS Nº82</li>
+                <li><strong>Especialidad:</strong> Técnico en Programación</li>
+                <li><strong>Teléfono:</strong> 762 114 02 75</li>
+                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/_antondm/?next=%2F" target="_blank">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 4a5 5 0 110 10 5 5 0 010-10zm6.5-.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="dialog" id="angel-dialog" aria-hidden="true" role="dialog" aria-labelledby="angel-title">
+    <div class="head">
+        <div id="angel-title"><strong>Ángel Yahel G. Salas</strong></div>
+        <div style="display:flex;gap:8px">
+            <button aria-label="Maximizar" onclick="toggleDialogSize('angel')" style="background:transparent;border:none;cursor:pointer;font-weight:700">🗖</button>
+            <button aria-label="Cerrar" onclick="closeDialog('angel')" style="background:transparent;border:none;cursor:pointer;font-weight:700">✖</button>
+        </div>
+    </div>
+    <div class="body">
+        <img src="angel.jpg" alt="Foto de Ángel" class="photo">
+        <div class="info">
+            <ul>
+                <li><strong>Edad:</strong> 18 años</li>
+                <li><strong>Estatura:</strong> 176 cm</li>
+                <li><strong>Institución:</strong> CBTIS Nº82</li>
+                <li><strong>Especialidad:</strong> Técnico en Programación</li>
+                <li><strong>Teléfono:</strong> 762 122 2889</li>
+                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/gs_angss/?next=%2F" target="_blank">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 4a5 5 0 110 10 5 5 0 010-10zm6.5-.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Font Awesome for icons -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>

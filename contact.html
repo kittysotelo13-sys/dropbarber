@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - DropBarber Elite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo" onclick="location.href='index.html'">DropBarber</div>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="about.html">Acerca de</a>
+                <a href="services.html">Servicios</a>
+                <a href="gallery.html">Galería</a>
+                <a href="barbers.html">Barberos</a>
+                <a href="tips.html">Tips</a>
+                <a href="testimonials.html">Testimonios</a>
+                <a href="contact.html" class="active">Contacto</a>
+                <button class="header-cta" onclick="location.href='contact.html'">Reservar Cita</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+
+<!-- CONTACT -->
+<section aria-label="Contacto">
+    <div class="container">
+        <h2>Contacto</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Información de Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Guadalupe S/N, Ciudad de Culiacan</p>
+                <p><i class="fas fa-phone"></i> +52 55 7740 2845</p>
+                <p><i class="fas fa-envelope"></i> contacto@dropbarber.com</p>
+                <p><i class="fas fa-clock"></i> Lun-Dom 12:00 - 21:00</p>
+            </div>
+            
+            <div class="service-card">
+                <h3>Envíanos un Mensaje</h3>
+                <p style="color: #888; font-size: 0.9rem; margin-bottom: 15px;">
+                    <em>Nota: El formulario de contacto requiere PHP en el servidor. Para enviar un mensaje, por favor escríbenos a <strong>contacto@dropbarber.com</strong> o llámanos al <strong>+52 55 7740 2845</strong></em>
+                </p>
+                <form class="contact-form" id="contact-form" onsubmit="return false;">
+                    <div class="form-group">
+                        <label>Nombre</label>
+                        <input type="text" name="name" class="form-control" placeholder="Tu nombre completo">
+                    </div>
+                    <div class="form-group">
+                        <label>Correo Electrónico</label>
+                        <input type="email" name="email" class="form-control" placeholder="tucorreo@ejemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Teléfono (Opcional)</label>
+                        <input type="tel" name="phone" class="form-control" placeholder="Tu teléfono">
+                    </div>
+                    <div class="form-group">
+                        <label>Asunto (Opcional)</label>
+                        <input type="text" name="subject" class="form-control" placeholder="Asunto del mensaje">
+                    </div>
+                    <div class="form-group">
+                        <label>Mensaje</label>
+                        <textarea name="message" class="form-control" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </div>
+                    <div class="form-group" style="text-align: center;">
+                        <input type="button" class="submit-btn" value="Enviar Mensaje" onclick="alert('Para enviar un mensaje, por favor escríbenos a contacto@dropbarber.com o llámanos al +52 55 7740 2845')" style="display: inline-block; width: 200px; margin-right: 15px;">
+                        <input type="button" class="reset-btn" onclick="document.getElementById('contact-form').reset()" value="Limpiar Formulario" style="display: inline-block; width: 200px;">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>DropBarber Elite</h3>
+                <p>Estilo, precisión y cuidado en cada corte — vive la experiencia de una barbería profesional con técnicas tradicionales y acabados modernos.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Acerca de</a></li>
+                    <li><a href="services.html">Servicios</a></li>
+                    <li><a href="gallery.html">Galería</a></li>
+                    <li><a href="tips.html">Tips</a></li>
+                    <li><a href="testimonials.html">Testimonios</a></li>
+                    <li><a href="barbers.html">Barberos</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av. Guadalupe S/N, Ciudad de Culiacan</p>
+                <p><i class="fas fa-phone"></i> +52 55 7740 2845</p>
+                <p><i class="fas fa-envelope"></i> contacto@dropbarber.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 <strong>DropBarber Elite</strong> • Estilo y tradición.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
